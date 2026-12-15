@@ -15,11 +15,13 @@ jobs:
         with:
           gradle-version: current
       - name: Build
-        working-directory: mod
-        run: gradle build --stacktrace
+        run: |
+          cd "$(dirname "$(find . -name settings.gradle | head -1)")"
+          pwd
+          gradle build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: BM-skin-and-icon-jar
           path: |
-            mod/build/libs/*.jar
-            !mod/build/libs/*-sources.jar
+            **/build/libs/*.jar
+            !**/build/libs/*-sources.jar
