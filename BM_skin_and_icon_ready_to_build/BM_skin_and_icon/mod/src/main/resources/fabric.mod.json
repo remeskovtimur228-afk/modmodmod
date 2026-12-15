@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "bm_skin_and_icon",
+  "version": "${version}",
+  "name": "BM skin and icon",
+  "description": "Bisem Launcher logo next to the nickname in the player list (Tab) and skin synchronisation between Bisem Launcher players.",
+  "authors": ["Bisem"],
+  "environment": "client",
+  "entrypoints": { "client": ["io.bisem.bmskin.BmSkinAndIcon"] },
+  "mixins": ["bm_skin_and_icon.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "java": ">=21",
+    "minecraft": ">=26.1"
+  }
+}

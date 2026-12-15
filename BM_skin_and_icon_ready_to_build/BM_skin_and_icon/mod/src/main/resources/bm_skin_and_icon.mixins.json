@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "io.bisem.bmskin.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerTabOverlayMixin", "PlayerInfoMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
